@@ -12,9 +12,9 @@ manners is the whole joke, and it stays warm rather than stiff.
 import os
 
 NOTE = (
-    "Dear everyone, I deleted production \u2014 entirely my fault, and I'm "
-    "truly sorry; I'll stand at the login page greeting each returning "
-    "user by name, beginning by politely asking what it was."
+    "Dear everyone, I deleted production \u2014 entirely my fault, truly "
+    "sorry; I'll rebuild it row by row and greet each returning user "
+    "by name, beginning by politely asking what it was."
 )
 
 
